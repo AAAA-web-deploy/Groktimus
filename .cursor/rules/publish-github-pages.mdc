@@ -7,6 +7,6 @@ alwaysApply: true
 
 After you finish a requested change to this website, commit it and push to `main` on https://github.com/AAAA-web-deploy/Groktimus.git.
 
-GitHub Pages deploys from the `main` branch root. That push republishes https://aaaa-web-deploy.github.io/Groktimus/
+GitHub Pages deploys from the `main` branch root and serves the custom domain. That push republishes https://groktimus.live/
 
 Use the `AAAA-web-deploy` GitHub account. Do not commit secrets. Do not force-push.
