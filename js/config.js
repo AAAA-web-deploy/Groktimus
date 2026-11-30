@@ -8,7 +8,7 @@ window.GROKLIVE_CONFIG = Object.freeze({
   contractAddress: '',
   links: {
     x: 'https://x.com/groktimus_eth',
-    telegram: '',
+    telegram: 'https://t.me/groktimuslive',
     buy: '',
     chart: '',
     source: 'https://x.com/elonmusk/status/2127098052616016315',
