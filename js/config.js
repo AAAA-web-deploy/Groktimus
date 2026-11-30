@@ -7,7 +7,7 @@ window.GROKLIVE_CONFIG = Object.freeze({
   lp: 'Burn Planned',
   contractAddress: '',
   links: {
-    x: '',
+    x: 'https://x.com/groktimus_eth',
     telegram: '',
     buy: '',
     chart: '',
