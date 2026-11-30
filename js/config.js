@@ -5,7 +5,7 @@ window.GROKLIVE_CONFIG = Object.freeze({
   totalSupply: '1B',
   tax: '0%',
   lp: 'Burn Planned',
-  contractAddress: '',
+  contractAddress: '0x21ea443da04feb5a340fed980d73a7e3d3bb4e26',
   links: {
     x: 'https://x.com/groktimus_eth',
     telegram: 'https://t.me/groktimuslive',
