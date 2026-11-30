@@ -1,0 +1,12 @@
+---
+description: Push website updates to GitHub so GitHub Pages republishes the live site
+alwaysApply: true
+---
+
+# Publish website updates
+
+After you finish a requested change to this website, commit it and push to `main` on https://github.com/AAAA-web-deploy/Groktimus.git.
+
+GitHub Pages deploys from the `main` branch root. That push republishes https://aaaa-web-deploy.github.io/Groktimus/
+
+Use the `AAAA-web-deploy` GitHub account. Do not commit secrets. Do not force-push.

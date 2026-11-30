@@ -1,0 +1,74 @@
+﻿file,status,dimensions,transparent,description,source,bytes
+01_brand/01_logo_circle.png,ready; review typography,1254 × 1254,No,Circular logo; corrected game-free artwork with LIVE badge.,"Previously generated game-free logo, relettered in pack",1713210
+01_brand/02_banner_3x1.png,ready,2172 × 724,No,"3:1 promotional fan concept; livestream planned, not live now.",New standalone image generation,2255928
+02_hero/03_studio_background.svg,ready — stylized vector background,Scalable SVG,No,"Text-free original scalable gaming studio; perspective wall, desk and lights.",New authored SVG; not photoreal render,11803
+02_hero/04_optimus_gamer.png,conditional — transparent composite cutout,976 × 695,Yes,"Robot gamer cutout, including hands and part of peripherals. Use composite hero as primary; cutout has source occlusion.","Standalone banner; original manually traced mask, cleaned alpha edges",1151643
+02_hero/05_elon.png,conditional — transparent composite cutout,585 × 667,Yes,Elon fan-art portrait cutout; right edge partially occluded. Use composite hero as primary; cutout has source occlusion.,"Standalone banner; original manually traced mask, cleaned alpha edges",680114
+02_hero/06_gameplay_screen.webp,"ready — native detail crop, limited resolution",495 × 250,No,"Illustrated fantasy game monitor detail, not real gameplay capture.",Standalone banner; native crop,53248
+02_hero/07_desk_foreground.svg,ready — scalable foreground,Scalable SVG,Yes,"Transparent separate desk, keyboard and mouse foreground; use only with layers lacking peripherals.",New authored SVG,9984
+02_hero/08_title.svg,ready vector,Scalable SVG,Yes,"Standalone brand title, transparent background.",Custom SVG artwork,793
+03_news/09_source_card.svg,ready vector — not authentic screenshot,Scalable SVG,No,Editorial source card with short quote; distinguishes software beta and future robot gaming.,Original X URL blocked (403); corroborated by Twiscan and Elon Musk Archive; see SOURCES.md,1106
+03_news/10_grok_brain.svg,ready — scalable feature graphic,Scalable SVG,No,Text-free conceptual Grok neural brain illustration.,"New authored SVG, conceptual not architecture",53321
+03_news/11_optimus_body.webp,ready — native detail crop,715 × 780,No,"Optimus-style body and headset, cropped from approved game-free art.",Standalone approved game-free logo,126430
+03_news/12_realtime_gaming.webp,ready — native wide detail crop,1105 × 188,No,Close-up of mechanical hands controlling mouse and keyboard.,Standalone banner,54942
+03_news/13_ai_robot_connection.svg,ready vector,Scalable SVG,Yes,"Scalable conceptual AI-to-robot diagram, not a technical architecture claim.",Custom SVG artwork,1249
+04_gallery/14_robot_playing.webp,ready — native composite crop,1162 × 685,No,"Robot at gaming station, with part of monitor and branding.",Standalone banner,218840
+04_gallery/15_visor_closeup.webp,ready detail crop,462 × 483,No,High-detail robot visor and headset close-up.,Generated logo crop,55254
+04_gallery/16_alternate_perspective.webp,ready — native composite crop,1220 × 690,No,Alternate three-quarter concept composition; not a rear camera shot.,Earlier standalone banner,223652
+04_gallery/17_elon_watching.webp,ready composite crop,1120 × 555,No,Elon and Optimus concept illustration.,Standalone banner crop,162124
+04_gallery/18_grok_strategy.svg,ready — scalable gallery illustration,Scalable SVG,No,AI reasoning and strategy dashboard illustration.,New authored SVG,59961
+04_gallery/19_human_ai_duo.webp,ready — native composite crop,1110 × 680,No,"Musk and robot gaming duo; illustrative, not actual event footage.",Earlier standalone banner,171282
+05_sections/20_livestream_background.svg,ready — stylized vector background,Scalable SVG,No,Dark broadcast set with cameras; no false live indicator.,New authored SVG,10934
+05_sections/21_tokenomics_background.svg,ready — scalable background,Scalable SVG,No,Red holographic token chamber; clear central coin placement.,New authored SVG,6039
+05_sections/22_metallic_token.svg,ready vector,Scalable SVG,Yes,Scalable metallic fan-token illustration.,Custom SVG artwork,1142
+05_sections/23_community_footer.svg,ready — scalable background,Scalable SVG,No,Original stylized Earth horizon and starfield; text-free footer.,New authored SVG,51235
+06_effects/24_red_particles.svg,ready vector,Scalable SVG,Yes,Transparent particle field; animate transform/opacity in CSS.,Custom SVG artwork,17095
+06_effects/25_blue_energy_trails.svg,ready vector,Scalable SVG,Yes,Transparent energy path; animate stroke dash or opacity.,Custom SVG artwork,510
+06_effects/26_circuit_overlay.svg,ready vector,Scalable SVG,Yes,Repeatable transparent circuit pattern.,Custom SVG artwork,448
+06_effects/27_smoke_overlay.png,ready procedural raster,1600 × 900,Yes,"True alpha, neutral smoke; tint with CSS if desired.",Procedural multiscale noise,453454
+06_effects/28_section_transition.svg,ready vector,Scalable SVG,Yes,Transparent animated section light divider.,Custom SVG artwork,548
+07_ui/29_brain_robot_symbols.svg,ready vector,Scalable SVG,Yes,"Two transparent brain/robot symbols, not official trademarks.",Custom SVG artwork,648
+07_ui/30_gaming_stream_icons.svg,ready vector,Scalable SVG,Yes,"Four white icons: gaming, broadcast, calendar, copy.",Custom SVG artwork,947
+07_ui/31_hud_frame.svg,ready vector,Scalable SVG,Yes,Transparent decorative HUD border.,Custom SVG artwork,478
+07_ui/32_livestream_planned.svg,ready vector,Scalable SVG,Yes,Planned status badge; never implies broadcast is active.,Custom SVG artwork,943
+08_responsive/04_optimus_gamer_alpha.webp,responsive derivative,976 × 695,Yes,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,377550
+08_responsive/05_elon_alpha.webp,responsive derivative,585 × 667,Yes,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,330140
+08_responsive/banner_1600.webp,responsive derivative,1600 × 533,No,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,203784
+08_responsive/banner_960.webp,responsive derivative,960 × 320,No,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,96448
+08_responsive/control_detail.webp,responsive derivative,925 × 225,No,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,57614
+08_responsive/elon_portrait.webp,responsive derivative,498 × 669,No,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,79526
+08_responsive/favicon.png,responsive derivative,64 × 64,Yes,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,11034
+08_responsive/hero_desktop.webp,responsive derivative,1920 × 1080,No,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,168158
+08_responsive/hero_mobile.webp,responsive derivative,900 × 1200,No,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,106314
+08_responsive/logo_128.png,responsive derivative,128 × 128,Yes,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,36259
+08_responsive/logo_512.webp,responsive derivative,512 × 512,Yes,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,76726
+08_responsive/logo_circle_alpha.png,responsive derivative,1254 × 1254,Yes,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,1952687
+08_responsive/optimus_portrait.webp,responsive derivative,441 × 510,No,Native-source crop/composite or responsive brand export; not a new independent render.,Approved standalone branding / existing source art,53722
+09_optimized/03_studio_background.webp,rasterized vector,1920 × 1080,No,1920 × 1080 raster export of authored stylized background.,Existing SVG original,50942
+09_optimized/20_livestream_background.webp,rasterized vector,1920 × 1080,No,1920 × 1080 raster export of authored stylized background.,Existing SVG original,59076
+09_optimized/21_tokenomics_background.webp,rasterized vector,1920 × 1080,No,1920 × 1080 raster export of authored stylized background.,Existing SVG original,58014
+09_optimized/23_community_footer.webp,rasterized vector,1920 × 1080,No,1920 × 1080 raster export of authored stylized background.,Existing SVG original,38680
+10_components/blue_light_leak.png,ready implementation component,1600 × 900,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,33109
+10_components/button_primary.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,468
+10_components/button_secondary.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,274
+10_components/icon_arrow.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,199
+10_components/icon_broadcast.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,311
+10_components/icon_calendar.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,270
+10_components/icon_check.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,192
+10_components/icon_close.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,198
+10_components/icon_community.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,315
+10_components/icon_game.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,284
+10_components/icon_home.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,208
+10_components/icon_menu.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,201
+10_components/icon_news.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,249
+10_components/panel.svg,ready implementation component,Scalable SVG,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,572
+10_components/red_light_leak.png,ready implementation component,1600 × 900,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,42258
+10_components/ring_glow.png,ready implementation component,1600 × 900,Yes,Individual UI or compositing effect; not a photoreal render.,Authored vector or procedural alpha raster,64204
+11_reference/concept_board_not_for_production.png,reference only,1536 × 1024,Yes,Asset board; never use thumbnails as production art.,New image generation returned combined board,3036562
+extras/avatar_512.png,helper,512 × 512,No,Existing support or preview artwork.,Previous release,366387
+extras/hero_composite.png,helper,2172 × 724,No,Existing support or preview artwork.,Previous release,2255928
+extras/icon_chart.svg,helper,Scalable SVG,Yes,Existing support or preview artwork.,Previous release,170
+extras/icon_copy.svg,helper,Scalable SVG,Yes,Existing support or preview artwork.,Previous release,257
+extras/icon_ethereum.svg,helper,Scalable SVG,Yes,Existing support or preview artwork.,Previous release,149
+extras/icon_telegram.svg,helper,Scalable SVG,Yes,Existing support or preview artwork.,Previous release,149
+extras/icon_x.svg,helper,Scalable SVG,Yes,Existing support or preview artwork.,Previous release,169

@@ -1,0 +1,2 @@
+Raster images decoded and verified; SVG XML parsed; manifest file sizes checked; alpha ranges checked for responsive character and logo exports.
+82 files including this report. Visual fidelity is not certified.

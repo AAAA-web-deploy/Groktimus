@@ -1,0 +1,9 @@
+PASS 1440x900: layout, menu, gallery, modal, pre-launch CA, sticky header
+PASS 1024x768: layout, menu, gallery, modal, pre-launch CA, sticky header
+PASS 768x1024: layout, menu, gallery, modal, pre-launch CA, sticky header
+PASS 390x844: layout, menu, gallery, modal, pre-launch CA, sticky header
+PASS 320x720: layout, menu, gallery, modal, pre-launch CA, sticky header
+PASS simulated valid CA: display, mocked clipboard, configured links
+PASS zero JS runtime errors in offline rendering
+PASS local HTML/CSS assets and internal anchors
+PASS Node HTTP server: index, CSS, JS, hero

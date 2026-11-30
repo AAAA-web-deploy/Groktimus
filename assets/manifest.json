@@ -1,0 +1,659 @@
+[
+  {
+    "file": "01_brand/01_logo_circle.png",
+    "status": "ready; review typography",
+    "dimensions": "1254 × 1254",
+    "transparent": "No",
+    "description": "Circular logo; corrected game-free artwork with LIVE badge.",
+    "source": "Previously generated game-free logo, relettered in pack",
+    "bytes": "1713210"
+  },
+  {
+    "file": "01_brand/02_banner_3x1.png",
+    "status": "ready",
+    "dimensions": "2172 × 724",
+    "transparent": "No",
+    "description": "3:1 promotional fan concept; livestream planned, not live now.",
+    "source": "New standalone image generation",
+    "bytes": "2255928"
+  },
+  {
+    "file": "02_hero/03_studio_background.svg",
+    "status": "ready — stylized vector background",
+    "dimensions": "Scalable SVG",
+    "transparent": "No",
+    "description": "Text-free original scalable gaming studio; perspective wall, desk and lights.",
+    "source": "New authored SVG; not photoreal render",
+    "bytes": "11803"
+  },
+  {
+    "file": "02_hero/04_optimus_gamer.png",
+    "status": "conditional — transparent composite cutout",
+    "dimensions": "976 × 695",
+    "transparent": "Yes",
+    "description": "Robot gamer cutout, including hands and part of peripherals. Use composite hero as primary; cutout has source occlusion.",
+    "source": "Standalone banner; original manually traced mask, cleaned alpha edges",
+    "bytes": "1151643"
+  },
+  {
+    "file": "02_hero/05_elon.png",
+    "status": "conditional — transparent composite cutout",
+    "dimensions": "585 × 667",
+    "transparent": "Yes",
+    "description": "Elon fan-art portrait cutout; right edge partially occluded. Use composite hero as primary; cutout has source occlusion.",
+    "source": "Standalone banner; original manually traced mask, cleaned alpha edges",
+    "bytes": "680114"
+  },
+  {
+    "file": "02_hero/06_gameplay_screen.webp",
+    "status": "ready — native detail crop, limited resolution",
+    "dimensions": "495 × 250",
+    "transparent": "No",
+    "description": "Illustrated fantasy game monitor detail, not real gameplay capture.",
+    "source": "Standalone banner; native crop",
+    "bytes": "53248"
+  },
+  {
+    "file": "02_hero/07_desk_foreground.svg",
+    "status": "ready — scalable foreground",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Transparent separate desk, keyboard and mouse foreground; use only with layers lacking peripherals.",
+    "source": "New authored SVG",
+    "bytes": "9984"
+  },
+  {
+    "file": "02_hero/08_title.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Standalone brand title, transparent background.",
+    "source": "Custom SVG artwork",
+    "bytes": "793"
+  },
+  {
+    "file": "03_news/09_source_card.svg",
+    "status": "ready vector — not authentic screenshot",
+    "dimensions": "Scalable SVG",
+    "transparent": "No",
+    "description": "Editorial source card with short quote; distinguishes software beta and future robot gaming.",
+    "source": "Original X URL blocked (403); corroborated by Twiscan and Elon Musk Archive; see SOURCES.md",
+    "bytes": "1106"
+  },
+  {
+    "file": "03_news/10_grok_brain.svg",
+    "status": "ready — scalable feature graphic",
+    "dimensions": "Scalable SVG",
+    "transparent": "No",
+    "description": "Text-free conceptual Grok neural brain illustration.",
+    "source": "New authored SVG, conceptual not architecture",
+    "bytes": "53321"
+  },
+  {
+    "file": "03_news/11_optimus_body.webp",
+    "status": "ready — native detail crop",
+    "dimensions": "715 × 780",
+    "transparent": "No",
+    "description": "Optimus-style body and headset, cropped from approved game-free art.",
+    "source": "Standalone approved game-free logo",
+    "bytes": "126430"
+  },
+  {
+    "file": "03_news/12_realtime_gaming.webp",
+    "status": "ready — native wide detail crop",
+    "dimensions": "1105 × 188",
+    "transparent": "No",
+    "description": "Close-up of mechanical hands controlling mouse and keyboard.",
+    "source": "Standalone banner",
+    "bytes": "54942"
+  },
+  {
+    "file": "03_news/13_ai_robot_connection.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Scalable conceptual AI-to-robot diagram, not a technical architecture claim.",
+    "source": "Custom SVG artwork",
+    "bytes": "1249"
+  },
+  {
+    "file": "04_gallery/14_robot_playing.webp",
+    "status": "ready — native composite crop",
+    "dimensions": "1162 × 685",
+    "transparent": "No",
+    "description": "Robot at gaming station, with part of monitor and branding.",
+    "source": "Standalone banner",
+    "bytes": "218840"
+  },
+  {
+    "file": "04_gallery/15_visor_closeup.webp",
+    "status": "ready detail crop",
+    "dimensions": "462 × 483",
+    "transparent": "No",
+    "description": "High-detail robot visor and headset close-up.",
+    "source": "Generated logo crop",
+    "bytes": "55254"
+  },
+  {
+    "file": "04_gallery/16_alternate_perspective.webp",
+    "status": "ready — native composite crop",
+    "dimensions": "1220 × 690",
+    "transparent": "No",
+    "description": "Alternate three-quarter concept composition; not a rear camera shot.",
+    "source": "Earlier standalone banner",
+    "bytes": "223652"
+  },
+  {
+    "file": "04_gallery/17_elon_watching.webp",
+    "status": "ready composite crop",
+    "dimensions": "1120 × 555",
+    "transparent": "No",
+    "description": "Elon and Optimus concept illustration.",
+    "source": "Standalone banner crop",
+    "bytes": "162124"
+  },
+  {
+    "file": "04_gallery/18_grok_strategy.svg",
+    "status": "ready — scalable gallery illustration",
+    "dimensions": "Scalable SVG",
+    "transparent": "No",
+    "description": "AI reasoning and strategy dashboard illustration.",
+    "source": "New authored SVG",
+    "bytes": "59961"
+  },
+  {
+    "file": "04_gallery/19_human_ai_duo.webp",
+    "status": "ready — native composite crop",
+    "dimensions": "1110 × 680",
+    "transparent": "No",
+    "description": "Musk and robot gaming duo; illustrative, not actual event footage.",
+    "source": "Earlier standalone banner",
+    "bytes": "171282"
+  },
+  {
+    "file": "05_sections/20_livestream_background.svg",
+    "status": "ready — stylized vector background",
+    "dimensions": "Scalable SVG",
+    "transparent": "No",
+    "description": "Dark broadcast set with cameras; no false live indicator.",
+    "source": "New authored SVG",
+    "bytes": "10934"
+  },
+  {
+    "file": "05_sections/21_tokenomics_background.svg",
+    "status": "ready — scalable background",
+    "dimensions": "Scalable SVG",
+    "transparent": "No",
+    "description": "Red holographic token chamber; clear central coin placement.",
+    "source": "New authored SVG",
+    "bytes": "6039"
+  },
+  {
+    "file": "05_sections/22_metallic_token.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Scalable metallic fan-token illustration.",
+    "source": "Custom SVG artwork",
+    "bytes": "1142"
+  },
+  {
+    "file": "05_sections/23_community_footer.svg",
+    "status": "ready — scalable background",
+    "dimensions": "Scalable SVG",
+    "transparent": "No",
+    "description": "Original stylized Earth horizon and starfield; text-free footer.",
+    "source": "New authored SVG",
+    "bytes": "51235"
+  },
+  {
+    "file": "06_effects/24_red_particles.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Transparent particle field; animate transform/opacity in CSS.",
+    "source": "Custom SVG artwork",
+    "bytes": "17095"
+  },
+  {
+    "file": "06_effects/25_blue_energy_trails.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Transparent energy path; animate stroke dash or opacity.",
+    "source": "Custom SVG artwork",
+    "bytes": "510"
+  },
+  {
+    "file": "06_effects/26_circuit_overlay.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Repeatable transparent circuit pattern.",
+    "source": "Custom SVG artwork",
+    "bytes": "448"
+  },
+  {
+    "file": "06_effects/27_smoke_overlay.png",
+    "status": "ready procedural raster",
+    "dimensions": "1600 × 900",
+    "transparent": "Yes",
+    "description": "True alpha, neutral smoke; tint with CSS if desired.",
+    "source": "Procedural multiscale noise",
+    "bytes": "453454"
+  },
+  {
+    "file": "06_effects/28_section_transition.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Transparent animated section light divider.",
+    "source": "Custom SVG artwork",
+    "bytes": "548"
+  },
+  {
+    "file": "07_ui/29_brain_robot_symbols.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Two transparent brain/robot symbols, not official trademarks.",
+    "source": "Custom SVG artwork",
+    "bytes": "648"
+  },
+  {
+    "file": "07_ui/30_gaming_stream_icons.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Four white icons: gaming, broadcast, calendar, copy.",
+    "source": "Custom SVG artwork",
+    "bytes": "947"
+  },
+  {
+    "file": "07_ui/31_hud_frame.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Transparent decorative HUD border.",
+    "source": "Custom SVG artwork",
+    "bytes": "478"
+  },
+  {
+    "file": "07_ui/32_livestream_planned.svg",
+    "status": "ready vector",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Planned status badge; never implies broadcast is active.",
+    "source": "Custom SVG artwork",
+    "bytes": "943"
+  },
+  {
+    "file": "08_responsive/04_optimus_gamer_alpha.webp",
+    "status": "responsive derivative",
+    "dimensions": "976 × 695",
+    "transparent": "Yes",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 377550
+  },
+  {
+    "file": "08_responsive/05_elon_alpha.webp",
+    "status": "responsive derivative",
+    "dimensions": "585 × 667",
+    "transparent": "Yes",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 330140
+  },
+  {
+    "file": "08_responsive/banner_1600.webp",
+    "status": "responsive derivative",
+    "dimensions": "1600 × 533",
+    "transparent": "No",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 203784
+  },
+  {
+    "file": "08_responsive/banner_960.webp",
+    "status": "responsive derivative",
+    "dimensions": "960 × 320",
+    "transparent": "No",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 96448
+  },
+  {
+    "file": "08_responsive/control_detail.webp",
+    "status": "responsive derivative",
+    "dimensions": "925 × 225",
+    "transparent": "No",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 57614
+  },
+  {
+    "file": "08_responsive/elon_portrait.webp",
+    "status": "responsive derivative",
+    "dimensions": "498 × 669",
+    "transparent": "No",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 79526
+  },
+  {
+    "file": "08_responsive/favicon.png",
+    "status": "responsive derivative",
+    "dimensions": "64 × 64",
+    "transparent": "Yes",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 11034
+  },
+  {
+    "file": "08_responsive/hero_desktop.webp",
+    "status": "responsive derivative",
+    "dimensions": "1920 × 1080",
+    "transparent": "No",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 168158
+  },
+  {
+    "file": "08_responsive/hero_mobile.webp",
+    "status": "responsive derivative",
+    "dimensions": "900 × 1200",
+    "transparent": "No",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 106314
+  },
+  {
+    "file": "08_responsive/logo_128.png",
+    "status": "responsive derivative",
+    "dimensions": "128 × 128",
+    "transparent": "Yes",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 36259
+  },
+  {
+    "file": "08_responsive/logo_512.webp",
+    "status": "responsive derivative",
+    "dimensions": "512 × 512",
+    "transparent": "Yes",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 76726
+  },
+  {
+    "file": "08_responsive/logo_circle_alpha.png",
+    "status": "responsive derivative",
+    "dimensions": "1254 × 1254",
+    "transparent": "Yes",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 1952687
+  },
+  {
+    "file": "08_responsive/optimus_portrait.webp",
+    "status": "responsive derivative",
+    "dimensions": "441 × 510",
+    "transparent": "No",
+    "description": "Native-source crop/composite or responsive brand export; not a new independent render.",
+    "source": "Approved standalone branding / existing source art",
+    "bytes": 53722
+  },
+  {
+    "file": "09_optimized/03_studio_background.webp",
+    "status": "rasterized vector",
+    "dimensions": "1920 × 1080",
+    "transparent": "No",
+    "description": "1920 × 1080 raster export of authored stylized background.",
+    "source": "Existing SVG original",
+    "bytes": 50942
+  },
+  {
+    "file": "09_optimized/20_livestream_background.webp",
+    "status": "rasterized vector",
+    "dimensions": "1920 × 1080",
+    "transparent": "No",
+    "description": "1920 × 1080 raster export of authored stylized background.",
+    "source": "Existing SVG original",
+    "bytes": 59076
+  },
+  {
+    "file": "09_optimized/21_tokenomics_background.webp",
+    "status": "rasterized vector",
+    "dimensions": "1920 × 1080",
+    "transparent": "No",
+    "description": "1920 × 1080 raster export of authored stylized background.",
+    "source": "Existing SVG original",
+    "bytes": 58014
+  },
+  {
+    "file": "09_optimized/23_community_footer.webp",
+    "status": "rasterized vector",
+    "dimensions": "1920 × 1080",
+    "transparent": "No",
+    "description": "1920 × 1080 raster export of authored stylized background.",
+    "source": "Existing SVG original",
+    "bytes": 38680
+  },
+  {
+    "file": "10_components/blue_light_leak.png",
+    "status": "ready implementation component",
+    "dimensions": "1600 × 900",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 33109
+  },
+  {
+    "file": "10_components/button_primary.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 468
+  },
+  {
+    "file": "10_components/button_secondary.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 274
+  },
+  {
+    "file": "10_components/icon_arrow.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 199
+  },
+  {
+    "file": "10_components/icon_broadcast.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 311
+  },
+  {
+    "file": "10_components/icon_calendar.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 270
+  },
+  {
+    "file": "10_components/icon_check.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 192
+  },
+  {
+    "file": "10_components/icon_close.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 198
+  },
+  {
+    "file": "10_components/icon_community.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 315
+  },
+  {
+    "file": "10_components/icon_game.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 284
+  },
+  {
+    "file": "10_components/icon_home.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 208
+  },
+  {
+    "file": "10_components/icon_menu.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 201
+  },
+  {
+    "file": "10_components/icon_news.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 249
+  },
+  {
+    "file": "10_components/panel.svg",
+    "status": "ready implementation component",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 572
+  },
+  {
+    "file": "10_components/red_light_leak.png",
+    "status": "ready implementation component",
+    "dimensions": "1600 × 900",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 42258
+  },
+  {
+    "file": "10_components/ring_glow.png",
+    "status": "ready implementation component",
+    "dimensions": "1600 × 900",
+    "transparent": "Yes",
+    "description": "Individual UI or compositing effect; not a photoreal render.",
+    "source": "Authored vector or procedural alpha raster",
+    "bytes": 64204
+  },
+  {
+    "file": "11_reference/concept_board_not_for_production.png",
+    "status": "reference only",
+    "dimensions": "1536 × 1024",
+    "transparent": "Yes",
+    "description": "Asset board; never use thumbnails as production art.",
+    "source": "New image generation returned combined board",
+    "bytes": 3036562
+  },
+  {
+    "file": "extras/avatar_512.png",
+    "status": "helper",
+    "dimensions": "512 × 512",
+    "transparent": "No",
+    "description": "Existing support or preview artwork.",
+    "source": "Previous release",
+    "bytes": 366387
+  },
+  {
+    "file": "extras/hero_composite.png",
+    "status": "helper",
+    "dimensions": "2172 × 724",
+    "transparent": "No",
+    "description": "Existing support or preview artwork.",
+    "source": "Previous release",
+    "bytes": 2255928
+  },
+  {
+    "file": "extras/icon_chart.svg",
+    "status": "helper",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Existing support or preview artwork.",
+    "source": "Previous release",
+    "bytes": 170
+  },
+  {
+    "file": "extras/icon_copy.svg",
+    "status": "helper",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Existing support or preview artwork.",
+    "source": "Previous release",
+    "bytes": 257
+  },
+  {
+    "file": "extras/icon_ethereum.svg",
+    "status": "helper",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Existing support or preview artwork.",
+    "source": "Previous release",
+    "bytes": 149
+  },
+  {
+    "file": "extras/icon_telegram.svg",
+    "status": "helper",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Existing support or preview artwork.",
+    "source": "Previous release",
+    "bytes": 149
+  },
+  {
+    "file": "extras/icon_x.svg",
+    "status": "helper",
+    "dimensions": "Scalable SVG",
+    "transparent": "Yes",
+    "description": "Existing support or preview artwork.",
+    "source": "Previous release",
+    "bytes": 169
+  }
+]
