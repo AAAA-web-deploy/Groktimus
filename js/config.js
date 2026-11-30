@@ -1,9 +1,10 @@
 /* Edit these fields before publishing. Null values hide unconfigured links.
    Never enter an unverified contract or claim unconfirmed tokenomics. */
 window.GROKLIVE_CONFIG = Object.freeze({
-  network: 'Ethereum (planned)',
-  totalSupply: 'To be confirmed',
-  tax: 'To be confirmed',
+  network: 'Ethereum',
+  totalSupply: '1B',
+  tax: '0%',
+  lp: 'Burn Planned',
   contractAddress: '',
   links: {
     x: '',
